@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Metio - Météo Maroc</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- <script defer src="script.js"></script> -->
+   <script src="https://kit.fontawesome.com/c123859339.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="branding">
+      <h1>Weather Forecast</h1>
+      <p id="date"></p>
+    </div>
+    <input type="text" id="search" placeholder="Casablanca" />
+  </header>
+
+  <section class="main-weather">
+    <div class="location-info">
+        <h2 id="city">New York</h2>
+        <p id="country">United States</p>
+        <h3 id="temperature">28°</h3>
+    </div>
+    <div class="weather-icon">
+        <div class="weather-status">
+            <img id="icon" class="weather-icon-img" src="https://cdn-icons-png.flaticon.com/512/869/869869.png" alt="weather icon" />
+            <p id="description">Clear sky</p>
+        </div>
+        <ul class="weather-details">
+            <li>Temp max: <span id="temp_max">32</span>°</li>
+            <li>Temp min: <span id="temp_min">21</span>°</li>
+            <li>Vent: <span id="wind">17</span>km/h</li>
+            <li>Humidité: <span id="humidity">67</span>%</li>
+        </ul>
+    </div>
+</section>
+
+   <section class="forecast">
+        <div class="forecast-header">
+            <div class="tab active">Today</div>
+            <div class="tab">Week</div>
+        </div>
+        
+        <div id="forecast-cards" class="forecast-cards">
+
+        </div>
+    </section>
+
+
+  <!-- Today's Highlight -->
+<section class="highlight-section">
+  <h2 class="section-title">Today’s highlight</h2>
+  <div class="highlight-cards">
+    <div class="highlight-card">
+      <p>Saturday 27th, 2024</p>
+      <p>🌡️ 27° / 34°</p>
+    </div>
+    <div class="highlight-card">
+      <p>Temp variation</p>
+      <p>11°</p>
+    </div>
+  </div>
+</section>
+
+<!-- Breaking News -->
+<!-- <section class="news-section">
+  <h2 class="section-title">Breaking news</h2>
+  <div class="news-cards">
+    <div class="news-card">
+      <img src="sun.jpg" alt="Sunset">
+      <div class="news-info">
+        <p class="date">27/08/2024</p>
+        <p class="source">BBC News</p>
+        <p class="description">Lorem ipsum dolor amet consectetur. Flashes tempor lacinia nec auctor.</p>
+        <p class="author">James Johnson</p>
+        <a href="#" class="news-link">Access article</a>
+      </div>
+    </div>
+    <div class="news-card">
+      <img src="rain.jpg" alt="Rain">
+      <div class="news-info">
+        <p class="date">29/07/2024</p>
+        <p class="source">BBC News</p>
+        <p class="description">Lorem ipsum dolor amet consectetur. Flashes tempor lacinia nec auctor.</p>
+        <p class="author">James Johnson</p>
+        <a href="#" class="news-link">Access article</a>
+      </div>
+    </div>
+    <div class="news-card">
+      <img src="city.jpg" alt="City Walk">
+      <div class="news-info">
+        <p class="date">25/07/2024</p>
+        <p class="source">BBC News</p>
+        <p class="description">Lorem ipsum dolor amet consectetur. Flashes tempor lacinia nec auctor.</p>
+        <p class="author">James Johnson</p>
+        <a href="#" class="news-link">Access article</a>
+      </div>
+    </div>
+  </div>
+  <div class="news-button">
+    <button>All news</button>
+  </div>
+</section> -->
+
+
+<section class="news-section">
+  <h2 class="section-title">Breaking news</h2>
+  <div class="news-cards" id="newsContainer">
+    <!-- Les cartes seront insérées ici par JavaScript -->
+  </div>
+</section>
+<!-- Footer -->
+<footer class="site-footer">
+  
+  
+  <div class="footer-icons">
+    <i class="fab fa-instagram"></i>
+    <i class="fab fa-facebook"></i>
+    <i class="far fa-comment"></i>
+  </div>
+  <p class="footer-note">
+    Website developed by João Marcos for personal and non-commercial purposes.<br>
+    Follow me on social media.
+  </p>
+</footer>
+
+   <script src="script.js"></script>
+</body>
+</html>
